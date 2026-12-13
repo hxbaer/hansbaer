@@ -99,7 +99,7 @@ background:
 expertise:
   label: "Expertise"
   heading: "What I know best"
-  image: "/images/hans-baer-focus.webp"
+  image: "/images/hans-baer-portrait.webp"
   image_alt: "Hans X. Baer"
   pillars:
     - title: "Retail leadership"
