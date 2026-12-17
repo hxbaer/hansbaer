@@ -184,6 +184,9 @@ layout: null
   .pillar { padding: 24px 0; border-top: 1px solid var(--line); }
   .pillar h3 { font-family: var(--serif); font-weight: 500; font-size: 26px; line-height: 1.2; }
   .pillar p { font-size: 15px; color: #45423c; margin-top: 6px; }
+  .band.text-only { grid-template-columns: 1fr; min-height: 0; }
+  .band.text-only .band-copy { padding: 113px max(80px, calc((100% - 1120px) / 2)) 120px; }
+  .band.text-only .pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 48px; }
 
   /* Travel */
   .travel { background: var(--ivory); color: var(--ink); padding: 113px 0 120px; }
@@ -239,6 +242,8 @@ layout: null
     .card.wide { grid-column: span 2; }
     .details { grid-template-columns: 1fr 1fr; }
     .band-copy { padding: 90px 48px; }
+    .band.text-only .band-copy { padding: 90px 48px; }
+    .band.text-only .pillars { grid-template-columns: 1fr; }
   }
   @media (max-width: 760px) {
     .wrap { padding: 0 24px; }
@@ -283,7 +288,7 @@ layout: null
     .card h3 { margin-top: 18px; }
     .band { grid-template-columns: 1fr; }
     .band-image { height: 420px; }
-    .band-copy { padding: 80px 24px; }
+    .band-copy, .band.text-only .band-copy { padding: 80px 24px; }
     .background { padding: 80px 0; }
     .details { grid-template-columns: 1fr; gap: 30px; }
     .contact { padding: 90px 0 65px; }
@@ -385,7 +390,7 @@ layout: null
     </div>
   </div>
   <div class="hero-image">
-    <img src="{{ d.hero.image }}" alt="{{ d.hero.image_alt | escape }}" width="1188" height="1324" fetchpriority="high">
+    <img src="{{ d.hero.image }}" alt="{{ d.hero.image_alt | escape }}" width="1122" height="1402" fetchpriority="high">
   </div>
 </section>
 
@@ -456,19 +461,24 @@ layout: null
   </div>
 </section>
 
-<section class="band" id="expertise">
+{%- assign band_img = d.expertise.image | strip %}
+<section class="band{% if band_img == "" %} text-only{% endif %}" id="expertise">
+{%- if band_img != "" %}
   <div class="band-image">
     <img src="{{ d.expertise.image }}" alt="{{ d.expertise.image_alt | escape }}" width="1122" height="1402" loading="lazy">
   </div>
+{%- endif %}
   <div class="band-copy">
     <div class="label">{{ d.expertise.label | escape }}</div>
     <h2>{{ d.expertise.heading | escape }}</h2>
+    <div class="pillars">
 {%- for p in d.expertise.pillars %}
     <div class="pillar">
       <h3>{{ p.title | escape }}</h3>
       <p>{{ p.text | escape }}</p>
     </div>
 {%- endfor %}
+    </div>
   </div>
 </section>
 

@@ -74,7 +74,7 @@ content:
         fields:
           - { name: label, label: Rubrik, type: string }
           - { name: heading, label: Überschrift, type: string }
-          - { name: image, label: Bild, type: image, description: "Hochformat, ca. 1000 × 1200 px" }
+          - { name: image, label: Bild, type: image, description: "Optional. Leer lassen = Abschnitt nur mit Text über die volle Breite. Hochformat, ca. 1000 × 1200 px" }
           - { name: image_alt, label: Bildbeschreibung (Alt-Text), type: string }
           - name: pillars
             label: Schwerpunkte
