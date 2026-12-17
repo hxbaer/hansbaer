@@ -16,8 +16,8 @@ hero:
     - "Born in Zürich"
     - "Based in Frankfurt"
     - "German & English"
-  image: "/images/hans-baer-suit.webp"
-  image_alt: "Portrait of Hans X. Baer in a pinstripe suit"
+  image: "/images/hans-baer-lobby.webp"
+  image_alt: "Portrait of Hans X. Baer in a pinstripe suit, leaning on a marble table"
 
 about:
   label: "About"
@@ -99,8 +99,8 @@ background:
 expertise:
   label: "Expertise"
   heading: "What I know best"
-  image: "/images/hans-baer-portrait.webp"
-  image_alt: "Hans X. Baer"
+  image: "/images/hans-baer-blazer.webp"
+  image_alt: "Portrait of Hans X. Baer in a navy blazer"
   pillars:
     - title: "Retail leadership"
       text: "Leading a team on the shop floor: hiring the right people, setting standards and running the store day to day, as I did at Montblanc and Louis Vuitton."
